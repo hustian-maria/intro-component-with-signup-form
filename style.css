@@ -1,0 +1,165 @@
+*, *::before, *::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: 'poppins';
+    src: url(../fonts/Poppins-Regular.ttf);
+    font-weight: 400;
+}
+@font-face {
+    font-family: 'poppins';
+    src: url(../fonts/Poppins-Medium.ttf);
+    font-weight: 500;
+}
+@font-face {
+    font-family: 'poppins';
+    src: url(../fonts/Poppins-SemiBold.ttf);
+    font-weight: 600;
+}
+@font-face {
+    font-family: 'poppins';
+    src: url(../fonts/Poppins-Bold.ttf);
+    font-weight: 700;
+}
+:root {
+    --DarkBlue: hsl(249, 10%, 26%);
+    --GrayishBlue: hsl(246, 25%, 77%);
+    --Blue: hsl(248, 32%, 49%);
+    --Red: hsl(0, 100%, 74%);
+    --Green: hsl(154, 59%, 51%);
+    --white:hsl(0, 0%, 100%);
+    --transparentred:hsla(0, 41%, 47%, 0.22);
+    --darkgreen:hsl(154,56%, 46%);
+    --fontregular:400;
+    --fontmedium:500;
+    --fontsemibold:600;
+    --fontbold:700;
+    --text-base:16px;
+
+}
+body{
+    font-family: 'poppins';
+    font-size: var(--text-base);
+    background-color: var(--Red);
+    background-image:url(../intro-component-with-signup-form-master/images/bg-intro-mobile.png);
+    font-weight: var(--fontregular);
+}
+main{
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 20px;
+
+}
+section {
+    color: var(--white);
+    text-align: center;
+    margin-bottom: 80px;
+
+}
+section h1{
+    font-size: 22px;
+    margin-bottom: 15px;
+
+}
+
+.notice {
+    width: 100%;
+    background-color: var(--Blue);
+    padding: 18px 20px;
+    text-align: center;
+    border-radius: 7px;
+    color: var(--white);
+    margin-bottom: 20px;
+    box-shadow: 0 8px 0 0 var(--Red);
+}
+form{
+    background-color: var(--white);
+    border-radius: 10px;
+    padding: 30px 20px;
+}
+.hidden {
+    display: none;
+}
+.form-group {
+    margin-bottom: 10px;
+    position: relative;  
+}
+.invalid {
+    border: 1px solid var(--Red);
+    color: var(--Red);
+}
+.error{
+    color: var(--Red);
+    font-size: calc(var(--text-base) - 3);
+    font-style: italic;
+    text-align: end;
+    font-weight: var(--fontmedium);
+}
+.error-icon{
+    position: absolute;
+    top: 25%;
+    right: 20px;
+}
+input {
+    display: block;
+    width: 100%;
+    padding: 18px 10px;
+    border-radius: 4px;
+    font-size: var(--text-base);
+    font-family: 'poppins', sans-serif;
+    font-weight: var(--fontsemibold);
+    border: 1px solid var(--GrayishBlue);
+}
+button {
+    display: block;
+    padding: 15px 10px;
+    width: 100%;
+    text-align: center;
+    border-radius: 5px;
+    font-size: var(--text-base);
+    font-family: 'poppins', sans-serif;
+    font-weight: var(--fontsemibold);
+    background-color: var(--Green);
+    color: var(--white);
+    margin-bottom: 20px;
+    border: none;
+    box-shadow: 0 6px 0 0 var(--darkgreen);
+    cursor: pointer;
+    text-transform: uppercase;
+}
+button:hover {
+    opacity: 0.8;
+}
+.terms {
+    text-align: center;
+    color: var(--GrayishBlue);
+    
+}
+ a {
+    color: var(--Red);
+    text-decoration: none;
+    font-weight: var(--fontsemibold);
+    font-family: 'poppins', sans-serif;
+}
+@media screen and (min-width:100px) {
+    body {
+        background-image: url(../images/bg-intro-desktop.png);
+    }
+    main {
+        display:flex;
+        justify-content: space-around;
+        align-items: center;
+        max-width: 80%;
+        margin: 0 auto;
+        font-family: 'poppins', sans-serif;
+    }
+    section {
+        max-width: 40%;
+        text-align: start;
+    }
+    h1 {
+        font-size: calc(var(--text-base) + 20px);
+    }
+}
